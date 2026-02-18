@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#061a2f" />
+  <title>Services · A-Construction</title>
+  <meta name="description" content="A-Construction – bygget med præcision. Kvalitet, pålidelighed og godt håndværk i hver eneste detalje." />
+  <link rel="preload" href="assets/brand/logo-white.png" as="image" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <a class="skip" href="#main">Spring til indhold</a>
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="A-Construction">
+        <img src="assets/brand/logo-white.png" alt="A-Construction logo" loading="eager" />
+        <div>
+          <div class="tag">Bygget med præcision</div>
+        </div>
+      </a>
+
+      <nav class="menu" aria-label="Hovedmenu">
+        <a href="services.html" aria-current="page">Services</a>
+        <a href="referencer.html" >Referencer</a>
+        <a href="om-os.html" >Om os</a>
+        <a href="kontakt.html" >Kontakt</a>
+      </nav>
+
+      <div style="display:flex; align-items:center; gap:10px">
+        <a class="cta" href="kontakt.html">
+          <span>Få et tilbud</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile" data-mobile>
+      <a href="services.html">Services</a>
+      <a href="referencer.html">Referencer</a>
+      <a href="om-os.html">Om os</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </div>
+</div>
+<main id="main">
+<header class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Forside / Services</div>
+      <h1 class="h1" style="margin-top:12px">Services</h1>
+      <p class="lead">Tydelig struktur, roligt udtryk og brandet integreret i baggrunden – klar til jeres rigtige indhold.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="cards">
+        <article class="card"><h3>Totalentreprise</h3><p>Planlægning, koordinering og aflevering – én samlet løsning.</p></article>
+        <article class="card"><h3>Renovering</h3><p>Fra mindre opgaver til større ombygninger med styr på detaljer.</p></article>
+        <article class="card"><h3>Nybyg</h3><p>Moderne udførelse med tidløse principper og kvalitetskontrol.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/brand/logo-white.png" alt="A-Construction" style="height:34px; width:auto; opacity:.95" loading="lazy" />
+        <p class="small" style="margin-top:12px; max-width:68ch">
+          Kvalitet, pålidelighed og godt håndværk i hver eneste detalje.
+          Vi kombinerer præcision, planlægning og udførelse – så projekter leveres sikkert og smukt.
+        </p>
+        <p class="small" style="margin-top:12px">© <span id="y"></span> A-Construction</p>
+      </div>
+      <div class="links" aria-label="Genveje">
+        <a href="services.html">Services</a>
+        <a href="referencer.html">Referencer</a>
+        <a href="om-os.html">Om os</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+    </div>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

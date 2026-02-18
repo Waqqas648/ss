@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#061a2f" />
+  <title>Referencer · A-Construction</title>
+  <meta name="description" content="A-Construction – bygget med præcision. Kvalitet, pålidelighed og godt håndværk i hver eneste detalje." />
+  <link rel="preload" href="assets/brand/logo-white.png" as="image" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <a class="skip" href="#main">Spring til indhold</a>
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="A-Construction">
+        <img src="assets/brand/logo-white.png" alt="A-Construction logo" loading="eager" />
+        <div>
+          <div class="tag">Bygget med præcision</div>
+        </div>
+      </a>
+
+      <nav class="menu" aria-label="Hovedmenu">
+        <a href="services.html" >Services</a>
+        <a href="referencer.html" aria-current="page">Referencer</a>
+        <a href="om-os.html" >Om os</a>
+        <a href="kontakt.html" >Kontakt</a>
+      </nav>
+
+      <div style="display:flex; align-items:center; gap:10px">
+        <a class="cta" href="kontakt.html">
+          <span>Få et tilbud</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile" data-mobile>
+      <a href="services.html">Services</a>
+      <a href="referencer.html">Referencer</a>
+      <a href="om-os.html">Om os</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </div>
+</div>
+<main id="main">
+<header class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Forside / Referencer</div>
+      <h1 class="h1" style="margin-top:12px">Referencer</h1>
+      <p class="lead">Et galleri-layout der matcher den arkitektoniske stil – udskift billeder og tekster.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="projects">
+        
+        <article class="project" style="grid-column: span 4">
+          <figure><img src="assets/img/project-1.png" alt="Projekt 1" loading="lazy" /></figure>
+          <div class="pbody"><h3 class="ptitle">Projekt 01</h3><p class="pmeta">Kort beskrivelse – sted, type, år.</p></div>
+        </article>
+        
+
+        <article class="project" style="grid-column: span 4">
+          <figure><img src="assets/img/project-2.png" alt="Projekt 2" loading="lazy" /></figure>
+          <div class="pbody"><h3 class="ptitle">Projekt 02</h3><p class="pmeta">Kort beskrivelse – sted, type, år.</p></div>
+        </article>
+        
+
+        <article class="project" style="grid-column: span 4">
+          <figure><img src="assets/img/project-3.png" alt="Projekt 3" loading="lazy" /></figure>
+          <div class="pbody"><h3 class="ptitle">Projekt 03</h3><p class="pmeta">Kort beskrivelse – sted, type, år.</p></div>
+        </article>
+        
+
+        <article class="project" style="grid-column: span 4">
+          <figure><img src="assets/img/project-4.png" alt="Projekt 4" loading="lazy" /></figure>
+          <div class="pbody"><h3 class="ptitle">Projekt 04</h3><p class="pmeta">Kort beskrivelse – sted, type, år.</p></div>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/brand/logo-white.png" alt="A-Construction" style="height:34px; width:auto; opacity:.95" loading="lazy" />
+        <p class="small" style="margin-top:12px; max-width:68ch">
+          Kvalitet, pålidelighed og godt håndværk i hver eneste detalje.
+          Vi kombinerer præcision, planlægning og udførelse – så projekter leveres sikkert og smukt.
+        </p>
+        <p class="small" style="margin-top:12px">© <span id="y"></span> A-Construction</p>
+      </div>
+      <div class="links" aria-label="Genveje">
+        <a href="services.html">Services</a>
+        <a href="referencer.html">Referencer</a>
+        <a href="om-os.html">Om os</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+    </div>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

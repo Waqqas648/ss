@@ -1,0 +1,196 @@
+
+:root{
+  --bg:#061a2f;
+  --bg2:#071f38;
+  --ink:#eaf2ff;
+  --muted:rgba(234,242,255,.72);
+  --hair:rgba(234,242,255,.14);
+  --hair2:rgba(234,242,255,.09);
+  --accent:#9fd1ff;
+  --card:rgba(255,255,255,.04);
+  --card2:rgba(255,255,255,.06);
+  --shadow: 0 20px 60px rgba(0,0,0,.35);
+  --radius:20px;
+  --max:1180px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  color:var(--ink);
+  background: radial-gradient(1200px 700px at 70% 10%, #0b2b55 0%, var(--bg) 55%),
+              radial-gradient(900px 600px at 20% 20%, #0a2548 0%, transparent 55%),
+              linear-gradient(180deg, var(--bg) 0%, var(--bg2) 100%);
+  overflow-x:hidden;
+}
+
+/* Blueprint grid */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:
+    linear-gradient(to right, var(--hair2) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hair2) 1px, transparent 1px),
+    radial-gradient(circle at 20% 20%, rgba(159,209,255,.06), transparent 45%),
+    radial-gradient(circle at 75% 30%, rgba(159,209,255,.05), transparent 55%);
+  background-size: 72px 72px, 72px 72px, auto, auto;
+  background-position: 0 0, 0 0, center, center;
+  opacity:.18;
+  mix-blend-mode: normal;
+}
+
+/* Subtilt blueprint/arkitekt-linje overlay (data-URI – ingen filstier der kan fejle på GitHub Pages) */
+body::after{
+  content:"";
+  position:fixed;
+  inset:-10% -10% -10% -10%;
+  pointer-events:none;
+  background-image:
+    linear-gradient(to bottom, rgba(255,255,255,.06), rgba(255,255,255,0)),
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%20800%22%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%239fd1ff%22%20stroke-width%3D%221%22%3E%0A%20%20%20%20%3Cpath%20opacity%3D%220.35%22%20d%3D%22M60%20110h420m-210-70v420M720%2080h380M910%2040v420M120%20520h520M330%20420h760%22%2F%3E%0A%20%20%20%20%3Cpath%20opacity%3D%220.25%22%20d%3D%22M180%20160h260M180%20160v260M980%20140h160M980%20140v260M520%20220h520%22%2F%3E%0A%20%20%20%20%3Cpath%20opacity%3D%220.20%22%20d%3D%22M110%20260h360M110%20260v360M760%20260h360M760%20260v360%22%2F%3E%0A%20%20%20%20%3Cpath%20opacity%3D%220.18%22%20d%3D%22M540%20120c140%2060%20220%20150%20250%20270M520%20620c140-40%20240-120%20300-240%22%2F%3E%0A%20%20%20%20%3Cpath%20opacity%3D%220.16%22%20d%3D%22M260%20640h260M950%20620h180M1030%20520v220M60%20680h1080%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E");
+  background-repeat:no-repeat;
+  background-position: center, 65% 15%;
+  background-size: cover, min(1200px, 92vw);
+  opacity:.14;
+  filter: blur(.15px);
+}
+
+a{color:inherit; text-decoration:none}
+
+.container{max-width:var(--max); margin:0 auto; padding:0 22px}
+
+.topbar{
+  position:sticky; top:0; z-index:50;
+  backdrop-filter: blur(10px);
+  background: rgba(6,26,47,.55);
+  border-bottom: 1px solid var(--hair2);
+}
+
+.nav{
+  display:flex; align-items:center; justify-content:space-between;
+  gap:18px; padding:16px 0;
+}
+
+.brand{display:flex; align-items:center; gap:12px; min-width: 220px}
+.brand img{height:40px; width:auto; display:block}
+.brand .tag{font-size:12px; color:var(--muted); letter-spacing:.18em; text-transform:uppercase}
+
+.menu{display:flex; align-items:center; gap:16px}
+.menu a{font-size:14px; color:var(--muted); padding:10px 10px; border-radius:12px}
+.menu a:hover{background:rgba(255,255,255,.04); color:var(--ink)}
+
+.cta{
+  display:inline-flex; align-items:center; gap:10px;
+  padding:10px 14px; border:1px solid var(--hair);
+  border-radius:999px; background: rgba(255,255,255,.03);
+  box-shadow: 0 10px 30px rgba(0,0,0,.18);
+}
+.cta:hover{background:rgba(255,255,255,.06)}
+
+.burger{display:none; border:1px solid var(--hair); background:rgba(255,255,255,.03); color:var(--ink);
+  border-radius:14px; padding:10px 12px;}
+
+.hero{padding:64px 0 34px; position:relative}
+.hero-grid{display:grid; grid-template-columns: 1.2fr .8fr; gap:26px; align-items:stretch}
+
+.kicker{display:inline-flex; align-items:center; gap:10px; color:var(--muted); font-size:13px; letter-spacing:.12em; text-transform:uppercase}
+.kicker .dot{width:8px; height:8px; border-radius:99px; background:rgba(159,209,255,.9); box-shadow:0 0 0 6px rgba(159,209,255,.15)}
+
+.h1{font-size: clamp(34px, 4vw, 56px); line-height:1.04; margin:14px 0 14px}
+.lead{font-size: clamp(16px, 1.6vw, 18px); color:var(--muted); line-height:1.75; max-width:62ch}
+
+.hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:22px}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:12px 16px; border-radius:14px; border:1px solid var(--hair);
+  background: rgba(255,255,255,.03);
+}
+.btn.primary{background: linear-gradient(135deg, rgba(159,209,255,.22), rgba(255,255,255,.04)); border-color:rgba(159,209,255,.28)}
+.btn:hover{background:rgba(255,255,255,.06)}
+
+.panel{
+  border:1px solid var(--hair2);
+  background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.03));
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow:hidden;
+  position:relative;
+}
+.panel::before{
+  content:"";
+  position:absolute; inset:0;
+  background: url('assets/brand/logo-web.svg') no-repeat 50% 45%;
+  background-size: 135%;
+  opacity:.08;
+  filter: blur(.15px);
+  pointer-events:none;
+}
+.panel-inner{position:relative; padding:20px}
+
+.statgrid{display:grid; grid-template-columns: repeat(2,1fr); gap:12px; margin-top:14px}
+.stat{
+  border:1px solid var(--hair2);
+  background: rgba(6,26,47,.45);
+  border-radius:16px; padding:14px;
+}
+.stat .num{font-size:22px; font-weight:700}
+.stat .lbl{color:var(--muted); font-size:12px; margin-top:4px}
+
+.section{padding:42px 0}
+.section-head{display:flex; align-items:flex-end; justify-content:space-between; gap:14px; margin-bottom:16px}
+.section-title{font-size:22px; margin:0}
+.section-sub{color:var(--muted); max-width:70ch; margin:0; line-height:1.65}
+
+.cards{display:grid; grid-template-columns: repeat(3,1fr); gap:14px}
+.card{border:1px solid var(--hair2); background: rgba(255,255,255,.03); border-radius:18px; padding:18px; position:relative; overflow:hidden}
+.card::after{content:""; position:absolute; inset:-2px; background: radial-gradient(500px 200px at 20% 0%, rgba(159,209,255,.10), transparent 60%);
+  opacity:.7; pointer-events:none}
+.card h3{margin:0 0 8px; font-size:16px}
+.card p{margin:0; color:var(--muted); line-height:1.65}
+
+.projects{display:grid; grid-template-columns: repeat(12,1fr); gap:14px}
+.project{grid-column: span 6; border-radius:18px; overflow:hidden; border:1px solid var(--hair2); background:rgba(255,255,255,.03)}
+.project figure{margin:0}
+.project img{width:100%; height:240px; object-fit:cover; display:block; filter:saturate(.95) contrast(1.02); opacity:.92}
+.project .pbody{padding:16px}
+.project .ptitle{margin:0 0 8px; font-size:16px}
+.project .pmeta{margin:0; color:var(--muted); line-height:1.6}
+
+.footer{padding:34px 0 44px; border-top:1px solid var(--hair2); margin-top:26px}
+.footer-grid{display:grid; grid-template-columns: 1.2fr .8fr; gap:20px; align-items:start}
+.small{color:var(--muted); font-size:13px; line-height:1.7}
+.links{display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end}
+.links a{color:var(--muted); padding:8px 10px; border-radius:12px; border:1px solid transparent}
+.links a:hover{border-color:var(--hair2); color:var(--ink)}
+
+.page-hero{padding:44px 0 22px}
+.breadcrumb{color:var(--muted); font-size:13px}
+
+@media (max-width: 980px){
+  .hero-grid{grid-template-columns:1fr;}
+  .cards{grid-template-columns:1fr;}
+  .projects .project{grid-column: span 12;}
+  .footer-grid{grid-template-columns:1fr;}
+  .links{justify-content:flex-start}
+}
+
+@media (max-width: 820px){
+  .menu{display:none}
+  .burger{display:inline-flex}
+  .brand{min-width:auto}
+}
+
+/* Mobile menu */
+.mobile{
+  display:none;
+  border-top:1px solid var(--hair2);
+  padding:10px 0 14px;
+}
+.mobile a{display:block; padding:12px 10px; color:var(--muted); border-radius:12px}
+.mobile a:hover{background:rgba(255,255,255,.04); color:var(--ink)}
+.mobile.show{display:block}
+
+.skip{position:absolute; left:-999px; top:auto; width:1px; height:1px; overflow:hidden}
+.skip:focus{left:18px; top:18px; width:auto; height:auto; padding:10px 12px; background:#fff; color:#000; border-radius:10px; z-index:1000}

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#061a2f" />
+  <title>Kontakt · A-Construction</title>
+  <meta name="description" content="A-Construction – bygget med præcision. Kvalitet, pålidelighed og godt håndværk i hver eneste detalje." />
+  <link rel="preload" href="assets/brand/logo-white.png" as="image" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <a class="skip" href="#main">Spring til indhold</a>
+    <div class="nav">
+      <a class="brand" href="index.html" aria-label="A-Construction">
+        <img src="assets/brand/logo-white.png" alt="A-Construction logo" loading="eager" />
+        <div>
+          <div class="tag">Bygget med præcision</div>
+        </div>
+      </a>
+
+      <nav class="menu" aria-label="Hovedmenu">
+        <a href="services.html" >Services</a>
+        <a href="referencer.html" >Referencer</a>
+        <a href="om-os.html" >Om os</a>
+        <a href="kontakt.html" aria-current="page">Kontakt</a>
+      </nav>
+
+      <div style="display:flex; align-items:center; gap:10px">
+        <a class="cta" href="kontakt.html">
+          <span>Få et tilbud</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="mobile" data-mobile>
+      <a href="services.html">Services</a>
+      <a href="referencer.html">Referencer</a>
+      <a href="om-os.html">Om os</a>
+      <a href="kontakt.html">Kontakt</a>
+    </div>
+  </div>
+</div>
+<main id="main">
+<header class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Forside / Kontakt</div>
+      <h1 class="h1" style="margin-top:12px">Kontakt</h1>
+      <p class="lead">Skriv til os – så vender vi hurtigt tilbage med næste skridt.</p>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="cards" style="grid-template-columns: 1.1fr .9fr">
+        <article class="card">
+          <h3>Kontaktformular</h3>
+          <p style="color:var(--muted); margin:0 0 14px">(Kan kobles på jeres foretrukne løsning senere. Her er layoutet.)</p>
+          <form action="#" method="post" onsubmit="return false" style="display:grid; gap:10px">
+            <label><span class="small">Navn</span><br><input required style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--hair2); background:rgba(0,0,0,.20); color:var(--ink)"/></label>
+            <label><span class="small">Email</span><br><input type="email" required style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--hair2); background:rgba(0,0,0,.20); color:var(--ink)"/></label>
+            <label><span class="small">Besked</span><br><textarea required rows="5" style="width:100%; padding:12px 12px; border-radius:14px; border:1px solid var(--hair2); background:rgba(0,0,0,.20); color:var(--ink)"></textarea></label>
+            <button class="btn primary" type="submit" style="justify-self:start">Send</button>
+          </form>
+        </article>
+        <article class="card">
+          <h3>Kontaktoplysninger</h3>
+          <p class="small">Telefon: <a href="tel:+45XXXXXXXX">+45 XX XX XX XX</a><br>
+          Email: <a href="mailto:info@a-construction.dk">info@a-construction.dk</a><br>
+          Adresse: (indsæt)</p>
+          <div style="margin-top:14px; border:1px solid var(--hair2); border-radius:16px; overflow:hidden">
+            <img src="assets/brand/visitkort_forside.png" alt="Brand reference" style="width:100%; height:auto; display:block; opacity:.9" loading="lazy" />
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/brand/logo-white.png" alt="A-Construction" style="height:34px; width:auto; opacity:.95" loading="lazy" />
+        <p class="small" style="margin-top:12px; max-width:68ch">
+          Kvalitet, pålidelighed og godt håndværk i hver eneste detalje.
+          Vi kombinerer præcision, planlægning og udførelse – så projekter leveres sikkert og smukt.
+        </p>
+        <p class="small" style="margin-top:12px">© <span id="y"></span> A-Construction</p>
+      </div>
+      <div class="links" aria-label="Genveje">
+        <a href="services.html">Services</a>
+        <a href="referencer.html">Referencer</a>
+        <a href="om-os.html">Om os</a>
+        <a href="kontakt.html">Kontakt</a>
+      </div>
+    </div>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
